@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kakachi - Front End Developer</title>
+    <meta name="description" content="Portfolio of Kakachi, a passionate front-end developer">
+    
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background-color: #ede6e6; /* grey background */
+            color: #FF9D42; /* orange text */
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #000000; /* black header */
+            padding: 1.5rem 2rem;
+            border-bottom: 2px solid #4D4D4D;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .hero-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+            gap: 4rem;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h2 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 4px;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            color: #858282;
+        }
+
+        .btn-projects {
+            display: inline-block;
+            background-color: #FF9D42;
+            color: #000000;
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 0.75rem;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .btn-projects:hover {
+            background-color: #FFA54D;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255, 157, 66, 0.3);
+        }
+
+        .hero-image {
+            flex: 1;
+            max-width: 500px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                padding: 2rem 1rem;
+            }
+
+            .hero-content h2 {
+                font-size: 2.5rem;
+            }
+
+            .hero-image {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>KAKACHI</h1>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>KAKACHI</h2>
+                <p>
+                    Front End Developer crafting beautiful, responsive web experiences 
+                    with modern technologies. Passionate about clean code and pixel-perfect designs.
+                </p>
+                <a href="#projects" class="btn-projects">MY PROJECTS</a>
+            </div>
+            <div class="hero-image">
+                <img src="kakashi-hero.jpg" alt="Kakashi">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
